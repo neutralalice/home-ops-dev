@@ -19,7 +19,7 @@ spec:
     matchLabels: {}
   disableUpgradeChecks: true
   env:
-    - name: KANIDM_OTEL_GRPC_URL
+    - name: KANIDM_OTEL_GRPC_ENDPOINT
       value: "http://otel-daemonset-collector.observability.svc.cluster.local:4317"
     - name: OTEL_SERVICE_NAME
       value: "kanidm"
