@@ -60,3 +60,7 @@ just talos::upgrade-k8s
 
 The node should join the cluster automatically and workloads will be scheduled
 once they report as ready.
+
+# Rolling Tokens
+
+For 1password tokens, it is sufficient to roll the token on expiry and replace the secret without double b64 encoding it.
