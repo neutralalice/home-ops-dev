@@ -90,7 +90,7 @@ spec:
       data:
         existingClaim: "{{ .Release.Name }}"
         globalMounts:
-          - path: /nogon/data
+          - path: /hister/data
       tmp:
         type: emptyDir
         globalMounts:
