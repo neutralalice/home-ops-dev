@@ -15,7 +15,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/qbittorrent
-              tag: 5.2.4@sha256:e2152a959659db421198b75abf2fd1b89086ca3ac8c1eedd6bcbe5d99617a6f5
+              tag: 5.3.1@sha256:a76fc7c8b732233d26d795f3d829cc713dfa76f018bfbe267c891590767b9101
             env:
               QBT_TORRENTING_PORT: &torrentPort 31288
               QBT_WEBUI_PORT: &port 80
