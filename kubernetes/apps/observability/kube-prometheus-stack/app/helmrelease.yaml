@@ -168,7 +168,7 @@ spec:
     additionalPrometheusRulesMap:
       custom-etcd-rules:
         groups:
-          - name: etcd
+          - name: custom-etcd.rules
             rules:
               - alert: etcdDatabaseHighFragmentationRatio
                 annotations:
