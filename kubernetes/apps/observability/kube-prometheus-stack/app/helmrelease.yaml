@@ -162,6 +162,9 @@ spec:
         folder: observability
         matchLabels:
           grafana.internal/instance: grafana
+    defaultRules:
+      disabled:
+        etcdDatabaseHighFragmentationRatio: true
     additionalPrometheusRulesMap:
       dockerhub-rules:
         groups:
