@@ -75,7 +75,7 @@ spec:
         enabled: true
         type: nfs
         server: 172.16.69.17
-        path: /volume1/torrent
+        path: /volume1/m/t
         globalMounts:
           - path: /media
       tmpfs:
