@@ -70,7 +70,7 @@ spec:
         enabled: true
         type: nfs
         server: 172.16.69.17
-        path: /volume1/media
+        path: /volume1/m/v
         advancedMounts:
           jellyfin:
             app:
