@@ -38,6 +38,6 @@ spec:
         seccompProfile:
           type: RuntimeDefault
       sync:
-        imageRepository: ghcr.io/1password/connect-sync
+        #        imageRepository: ghcr.io/1password/connect-sync
         resources: *resources
         securityContext: *securityContext
