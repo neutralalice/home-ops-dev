@@ -37,11 +37,12 @@ spec:
               repository: ghcr.io/asciimoo/nogon
               tag: v0.23.0@sha256:06ab8372f5f10862c44443b5ddb4e2124de02f3ece18361e659299418af0763a
             env:
-              GOMEMLIMIT: 512MiB
-              HISTER__SERVER__ADDRESS: "[::]:4433"
-              HISTER__SERVER__BASE_URL: https://nogon.${SECRET_DOMAIN}
-              HISTER__SERVER__METRICS: true
-              HISTER__APP__LOG_FORMAT: json
+              GOMEMLIMIT: 1024MiB
+              NOGON__SERVER__ADDRESS: "[::]:4433"
+              NOGON__SERVER__BASE_URL: https://nogon.${SECRET_DOMAIN}
+              NOGON__SERVER__METRICS: true
+              NOGON__APP__LOG_FORMAT: json
+              NOGON__APP__LOG_LEVEL: info
             probes:
               liveness: &probes
                 enabled: true
