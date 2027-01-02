@@ -14,7 +14,7 @@ spec:
         reloader.stakater.com/auto: "true"
       api:
         httpPort: 80
-        imageRepository: ghcr.io/1password/connect-api
+        #        imageRepository: ghcr.io/1password/connect-api
         serviceMonitor:
           enabled: true
         resources: &resources
